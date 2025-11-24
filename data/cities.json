@@ -1,0 +1,28 @@
+{
+  "cities": [
+    {
+      "cityName": "Mugla",
+      "country": "Turkiye",
+      "date": "2025-09-14T13:27:36.000Z",
+      "emoji": "🇹🇷",
+      "notes": "Üniversite başladı",
+      "position": {
+        "lat": "37.21474543264282",
+        "lng": "28.36455345153809"
+      },
+      "id": 1
+    },
+    {
+      "cityName": "Fatsa",
+      "country": "Turkiye",
+      "date": "2025-08-03T13:28:00.000Z",
+      "emoji": "🇹🇷",
+      "notes": "Ailecek karadeniz turumuzdaki bir lokasyonumuz",
+      "position": {
+        "lat": "41.03093833644863",
+        "lng": "37.497882843017585"
+      },
+      "id": 2
+    }
+  ]
+}
