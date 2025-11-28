@@ -1,18 +1,6 @@
 {
   "cities": [
     {
-      "cityName": "Mugla",
-      "country": "Turkiye",
-      "date": "2025-09-14T13:27:36.000Z",
-      "emoji": "🇹🇷",
-      "notes": "Üniversite başladı",
-      "position": {
-        "lat": "37.21474543264282",
-        "lng": "28.36455345153809"
-      },
-      "id": 1
-    },
-    {
       "cityName": "Fatsa",
       "country": "Turkiye",
       "date": "2025-08-03T13:28:00.000Z",
@@ -23,6 +11,30 @@
         "lng": "37.497882843017585"
       },
       "id": 2
+    },
+    {
+      "cityName": "Budapest IX.",
+      "country": "Hungary",
+      "date": "2025-11-28T10:24:15.866Z",
+      "emoji": "🇭🇺",
+      "notes": "iyi\n",
+      "position": {
+        "lat": "47.481016589036074",
+        "lng": "19.06539916992188"
+      },
+      "id": 3
+    },
+    {
+      "cityName": "Tosya",
+      "country": "Turkiye",
+      "date": "2025-11-28T10:25:46.983Z",
+      "emoji": "🇹🇷",
+      "notes": "",
+      "position": {
+        "lat": "41.014620114274955",
+        "lng": "34.03924942016602"
+      },
+      "id": 4
     }
   ]
 }

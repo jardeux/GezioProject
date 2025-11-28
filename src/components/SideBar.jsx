@@ -10,7 +10,7 @@ function SideBar() {
       <Outlet />
       <footer className={styles.footer}>
         <p className={styles.copyright}>
-          &copy; {new Date().getFullYear()} WorldWise. All rights reserved.
+          &copy; {new Date().getFullYear()} Gezio. All rights reserved.
         </p>
       </footer>
     </div>

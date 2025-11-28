@@ -4,8 +4,7 @@ const FAKE_USER = {
   name: "Umut",
   email: "umut@example.com",
   password: "qwerty",
-  avatar:
-    "https://pbs.twimg.com/profile_images/1976017776734085120/W04YRXwp_400x400.jpg",
+  avatar: "../public/user.png",
 };
 const AuthContext = createContext();
 
@@ -32,6 +31,8 @@ function FakeAuthProvider({ children }) {
     if (FAKE_USER.email === email && FAKE_USER.password === password) {
       dispatch({ type: "login", payload: FAKE_USER });
       navigate("/app");
+    } else {
+      alert("Geçersiz email veya şifre. 🫵🏻"); 
     }
   }
   function logout() {

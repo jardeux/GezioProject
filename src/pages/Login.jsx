@@ -15,6 +15,8 @@ export default function Login() {
     e.preventDefault();
     if (email && password) {
       login(email, password);
+    } else {
+      alert("Lütfen email ve şifre giriniz.");
     }
   }
 
